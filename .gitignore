@@ -1,0 +1,6 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# AppleDouble and macOS metadata
+._*
+.DS_Store
